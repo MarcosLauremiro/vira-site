@@ -74,12 +74,15 @@ a { color: inherit; }
 h1 { font-size: clamp(50px, 7vw, 98px); line-height: 1.06; letter-spacing: -1px; margin-bottom: 14px; }
 .hero__bubble {
   display: inline-block; margin-top: 10px; padding: 0.02em 0.32em 0.1em; background: var(--rosa); border: 4px solid var(--preto);
-  border-radius: 28px; box-shadow: var(--sombra-g); rotate: -2deg; position: relative; white-space: nowrap;
+  border-radius: 28px; position: relative; white-space: nowrap;
+  /* sombra em volta do balão e da pontinha juntos */
+  filter: drop-shadow(8px 8px 0 var(--preto));
 }
-.hero__bubble::after {
-  content: ""; position: absolute; left: 56px; bottom: -26px; width: 34px; height: 30px; background: var(--rosa);
-  border-left: 4px solid var(--preto); border-bottom: 4px solid var(--preto); transform: skewX(-24deg) rotate(-8deg);
-}
+/* Pontinha do balão: triângulo preto (borda) com um rosa por cima, colado na borda de baixo */
+.hero__bubble::before,
+.hero__bubble::after { content: ""; position: absolute; top: 100%; clip-path: polygon(0 0, 100% 0, 12% 100%); }
+.hero__bubble::before { left: 54px; width: 46px; height: 38px; background: var(--preto); }
+.hero__bubble::after { left: 60px; width: 31px; height: 27px; background: var(--rosa); }
 .lead { max-width: 36ch; font-size: 21px; line-height: 1.45; font-weight: 500; }
 .note { font-size: 14px; font-weight: 800; }
 
