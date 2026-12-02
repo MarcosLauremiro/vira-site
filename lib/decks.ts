@@ -12,6 +12,12 @@ export type Deck = {
 
 export const decks = data as Deck[];
 
+export function playersFit(a: Deck["audience"]): "casal" | "galera" | "ambos" {
+  if (a === "casal") return "casal";
+  if (a === "quebra-gelo" || a === "todos") return "ambos";
+  return "galera";
+}
+
 export function audienceLabel(a: Deck["audience"]) {
   if (a === "casal") return "Pra casal";
   if (a === "quebra-gelo" || a === "todos") return "Casal ou galera";

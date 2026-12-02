@@ -6,7 +6,7 @@ export const metadata: Metadata = { title: "Termos de uso" };
 
 export default function Termos() {
   return (
-    <LegalPage title="Termos de uso" updated="2 de dezembro de 2026">
+    <LegalPage title="Termos de uso" file="termos.txt" updated="2 de dezembro de 2026">
       <p>Ao usar o app Vira!, você concorda com estes termos. Eles são curtos de propósito.</p>
 
       <h2>Quem pode jogar</h2>

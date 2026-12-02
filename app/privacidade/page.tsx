@@ -6,7 +6,7 @@ export const metadata: Metadata = { title: "Política de privacidade" };
 
 export default function Privacidade() {
   return (
-    <LegalPage title="Política de privacidade" updated="2 de dezembro de 2026">
+    <LegalPage title="Política de privacidade" file="privacidade.txt" updated="2 de dezembro de 2026">
       <p>
         Esta política explica quais dados o app Vira! usa, por quê e como você pode pedir que sejam apagados. O responsável pelo app é{" "}
         {site.owner}, que você pode contatar em <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>.
