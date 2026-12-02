@@ -1,0 +1,155 @@
+[
+  {
+    "id": "basico",
+    "name": "Básico",
+    "description": "Pra galera numa festa ou em casa: rir muito sem passar do limite",
+    "color": "#3B7BFF",
+    "audience": "amigos",
+    "isFree": true,
+    "priceCents": null
+  },
+  {
+    "id": "esquentando",
+    "name": "Esquentando as coisas",
+    "description": "Pra roda com clima de paquera, quando a festa já esquentou",
+    "color": "#E8332A",
+    "audience": "encontro",
+    "isFree": false,
+    "priceCents": 690
+  },
+  {
+    "id": "quem-e-mais-provavel",
+    "name": "Quem é mais provável",
+    "description": "Pra turma que se conhece bem votar e zoar uns aos outros",
+    "color": "#FF6FAE",
+    "audience": "amigos",
+    "isFree": true,
+    "priceCents": null
+  },
+  {
+    "id": "mais-provavel-casal",
+    "name": "Mais provável: casal",
+    "description": "Pro casal votar quem de vocês dois faz cada coisa",
+    "color": "#FF7A1A",
+    "audience": "casal",
+    "isFree": false,
+    "priceCents": 690
+  },
+  {
+    "id": "mais-provavel-picante",
+    "name": "Mais provável: picante",
+    "description": "Pra galera votar quem da roda é o mais safado",
+    "color": "#E8332A",
+    "audience": "encontro",
+    "isFree": false,
+    "priceCents": 690
+  },
+  {
+    "id": "mais-provavel-firma",
+    "name": "Mais provável: da firma",
+    "description": "Pros colegas de trabalho no happy hour",
+    "color": "#9BEA3B",
+    "audience": "amigos",
+    "isFree": false,
+    "priceCents": 690
+  },
+  {
+    "id": "na-mesa-do-bar",
+    "name": "Na mesa do bar",
+    "description": "Pra amigos na mesa do bar, entre uma cerveja e outra",
+    "color": "#FF7A1A",
+    "audience": "amigos",
+    "isFree": false,
+    "priceCents": 690
+  },
+  {
+    "id": "nao-julgamos",
+    "name": "Não julgamos",
+    "description": "Pra amigos próximos contarem o que nunca contaram",
+    "color": "#7B4DFF",
+    "audience": "amigos",
+    "isFree": true,
+    "priceCents": null
+  },
+  {
+    "id": "relacionamento-aberto",
+    "name": "Relacionamento Aberto",
+    "description": "Pro casal conversar sobre abrir a relação, com calma e sinceridade",
+    "color": "#E8332A",
+    "audience": "casal",
+    "isFree": false,
+    "priceCents": 690
+  },
+  {
+    "id": "se-conhecendo",
+    "name": "Se conhecendo",
+    "description": "Pra quebrar o gelo: primeiro encontro, gente nova ou casal",
+    "color": "#9BEA3B",
+    "audience": "quebra-gelo",
+    "isFree": false,
+    "priceCents": 690
+  },
+  {
+    "id": "com-um-vinho",
+    "name": "Com um vinho",
+    "description": "Pra noites tranquilas, a dois ou com amigos, conversando de verdade",
+    "color": "#7B4DFF",
+    "audience": "todos",
+    "isFree": false,
+    "priceCents": 690
+  },
+  {
+    "id": "amizade-colorida",
+    "name": "Amizade colorida",
+    "description": "Pra amigos com clima, quando a amizade está ficando colorida",
+    "color": "#FF6FAE",
+    "audience": "encontro",
+    "isFree": false,
+    "priceCents": 690
+  },
+  {
+    "id": "vai-pegar-fogo",
+    "name": "Vai pegar fogo",
+    "description": "Pro casal a sós, esquentando a noite aos poucos",
+    "color": "#FF7A1A",
+    "audience": "casal",
+    "isFree": false,
+    "priceCents": 690
+  },
+  {
+    "id": "desafios-hardcore",
+    "name": "Desafios hardcore",
+    "description": "Pra turma competitiva ver quem aguenta os desafios mais difíceis",
+    "color": "#3B7BFF",
+    "audience": "amigos",
+    "isFree": false,
+    "priceCents": 690
+  },
+  {
+    "id": "voce-nao-vai-aguentar",
+    "name": "Você não vai aguentar",
+    "description": "Pra amigos sem vergonha nenhuma testarem até onde vão",
+    "color": "#111111",
+    "audience": "amigos",
+    "isFree": false,
+    "priceCents": 690
+  },
+  {
+    "id": "sem-filtro",
+    "name": "💦",
+    "description": "Pro casal a sós, numa noite sem limites",
+    "color": "#7B4DFF",
+    "audience": "casal",
+    "isFree": false,
+    "priceCents": 690
+  },
+  {
+    "id": "na-cama",
+    "name": "Na cama",
+    "description": "Pro casal no quarto, testando posições e coisas novas",
+    "color": "#FF6FAE",
+    "audience": "casal",
+    "isFree": false,
+    "priceCents": 690
+  }
+]
