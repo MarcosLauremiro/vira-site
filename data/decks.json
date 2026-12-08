@@ -9,6 +9,15 @@
     "priceCents": null
   },
   {
+    "id": "quebra-gelo",
+    "name": "Quebra-gelo",
+    "description": "Pra começar a noite: a dois ou em grupo, em qualquer lugar",
+    "color": "#9BEA3B",
+    "audience": "quebra-gelo",
+    "isFree": true,
+    "priceCents": null
+  },
+  {
     "id": "esquentando",
     "name": "Esquentando as coisas",
     "description": "Pra roda com clima de paquera, quando a festa já esquentou",

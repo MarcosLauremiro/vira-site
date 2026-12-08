@@ -15,7 +15,7 @@ const body = localFont({
   display: "swap",
 });
 
-const description = "Desafios, verdades e votações pra jogar na roda, com os amigos, no date ou a dois. 17 baralhos, 3 grátis. Só pra maiores de 18.";
+const description = "Desafios, verdades e votações pra jogar na roda, com os amigos, no date ou a dois. 18 baralhos, 4 grátis. Só pra maiores de 18.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),

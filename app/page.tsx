@@ -17,7 +17,7 @@ const steps = [
 const features = [
   { file: "do_grupo.exe", title: "Baralho do seu grupo", text: "Escreva as cartas com as piadas internas da turma. O primeiro é grátis, com até 25 cartas.", color: "#9BEA3B" },
   { file: "misturar.exe", title: "Misture os baralhos", text: "Junte todos os seus baralhos numa partida só. Cada carta aparece na cor do baralho dela.", color: "#FF7A1A" },
-  { file: "sem_assinatura.exe", title: "Sem assinatura", text: "Três baralhos grátis. Os outros você compra um por vez, mais barato que um drink.", color: "#FFD60A" },
+  { file: "sem_assinatura.exe", title: "Sem assinatura", text: "Quatro baralhos grátis. Os outros você compra um por vez, mais barato que um drink.", color: "#FFD60A" },
 ];
 
 export default function Home() {
