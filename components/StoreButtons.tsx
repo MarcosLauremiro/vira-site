@@ -10,14 +10,14 @@ function DownloadIcon() {
   );
 }
 
-/** Botões das lojas. A App Store aparece como "em breve" até ter link. */
+/** Botões das lojas. Durante o teste fechado, o Google Play leva pro grupo de testadores; a App Store aparece como "em breve". */
 export function StoreButtons() {
   return (
     <div className="stores">
-      <a className="store" href={site.playStoreUrl} target="_blank" rel="noopener noreferrer">
+      <a className="store" href={site.testGroupUrl} target="_blank" rel="noopener noreferrer">
         <DownloadIcon />
         <span>
-          <small>Disponível no</small>
+          <small>Seja testador no</small>
           <strong>Google Play</strong>
         </span>
       </a>

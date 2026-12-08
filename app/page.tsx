@@ -35,8 +35,8 @@ export default function Home() {
                 <a href="#como-joga">Como joga</a>
                 <a href="#baralhos">Baralhos</a>
               </span>
-              <a className="btn btn--dark btn--sm" href="#baixar">
-                Baixar grátis
+              <a className="btn btn--dark btn--sm" href="/teste/">
+                Testar grátis
               </a>
             </nav>
 
@@ -50,7 +50,7 @@ export default function Home() {
                 <p className="lead">Desafios, verdades e votações pra jogar com os amigos, no date ou a dois. Um celular, todo mundo junto.</p>
                 <StoreButtons />
                 <p className="note">
-                  {decks.length} baralhos, {free} grátis. Só pra maiores de 18.
+                  {decks.length} baralhos, {free} grátis. Só pra maiores de 18. <a href="/teste/">Como entrar no teste</a>
                 </p>
               </div>
 
@@ -121,8 +121,11 @@ export default function Home() {
           <div className="wrap cta">
             <div className="cta__copy">
               <h2 className="cta__title">Bora jogar?</h2>
-              <p className="lead">Baixe o Vira!, chame a galera e vire a primeira carta. Os baralhos grátis já vêm no app e funcionam sem internet.</p>
+              <p className="lead">O Vira! está em teste no Google Play. Entre no grupo de testadores, chame a galera e vire a primeira carta.</p>
               <StoreButtons />
+              <p className="note">
+                <a href="/teste/">Veja o passo a passo do teste</a>
+              </p>
             </div>
             <div className="cta__mascots">
               <span className="speech speech--left" aria-hidden="true">
